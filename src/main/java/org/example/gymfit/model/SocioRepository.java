@@ -4,7 +4,8 @@ import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 
 public class SocioRepository {
-    private static final ObservableList<Socio> socios = FXCollections.observableArrayList(DatosEjemplo.cargarIniciales());
+    // Al arrancar carga los socios guardados; si no hay archivo, usa los datos de ejemplo
+    private static final ObservableList<Socio> socios = FXCollections.observableArrayList(SociosTsv.cargar());
 
     public static ObservableList<Socio> getSocios() { return socios; }
 
