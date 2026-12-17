@@ -40,3 +40,4 @@ build/
 
 *.keystore
 *.jks
+dependency-reduced-pom.xml
